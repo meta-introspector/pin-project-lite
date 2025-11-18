@@ -2,7 +2,7 @@
 name = "pin-project-lite"
 version = "0.2.16" #publish:version
 edition = "2018"
-rust-version = "1.37" # For underscore consts
+# rust-version = "1.37" # For underscore consts
 license = "Apache-2.0 OR MIT"
 repository = "https://github.com/taiki-e/pin-project-lite"
 keywords = ["pin", "macros"]
@@ -32,12 +32,12 @@ trybuild = { git = "https://github.com/taiki-e/trybuild.git", branch = "dev-old-
 [lints]
 workspace = true
 
-[workspace]
-members = [
-    "tests/no-core",
-    "tests/no-std",
-    "tests/lint",
-]
+#[workspace]
+#members = [
+#    "tests/no-core",
+#    "tests/no-std",
+#    "tests/lint",
+#]
 
 # This table is shared by projects under github.com/taiki-e.
 # Expect for unexpected_cfgs.check-cfg, it is not intended for manual editing.
